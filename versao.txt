@@ -1,0 +1,3 @@
+versao=1.0.0
+arquivo=AmonManager-Instalar.exe
+sha256=4a84add4db5c4d60879bd453cb0d0dd6e2a2501cccf1f14ba7bce408d4d55adc
