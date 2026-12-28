@@ -26,7 +26,7 @@ Depois disso, é só abrir e clicar em **Logar todos**.
 - Reloga os chars depois do server save.
 
 ## O que ele não faz
-- Não pede, não lê e não guarda seu e-mail nem sua senha. O login usa o que o próprio client já lembra.
+- Não pede nem guarda seu e-mail e sua senha. O login usa o que o próprio client já lembra. Para saber qual conta é qual, ele mostra o e-mail no client por um instante e esconde de novo.
 - Não lê a memória do jogo nem altera o client.
 
 ## Requisitos
