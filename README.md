@@ -4,7 +4,7 @@ Programa para Windows que abre seus clients do AmonOT, loga seus chars, avisa qu
 
 ## Baixar
 
-**[Baixar o instalador (versão 1.0.0)](https://github.com/eemb/amon-manager/raw/main/AmonManager-Instalar.exe)**
+**[Baixar o instalador (versão 1.2.1)](https://github.com/eemb/amon-manager/raw/main/AmonManager-Instalar.exe)**
 
 Versão de teste: se algo der errado, conte o que aconteceu e mande o arquivo criado em **Configurações > Enviar diagnóstico**.
 
@@ -22,8 +22,10 @@ Depois disso, é só abrir e clicar em **Logar todos**.
 ## O que ele faz
 - Loga os chars que você escolher, de uma ou mais contas salvas no client.
 - Mostra quem está online, quem caiu e quem está com o cavebot ligado.
-- Acha o script na lista do client, dá Load e liga.
+- Acha o script na lista do client, dá Load e liga. Para trocar, clique no nome do script no painel.
 - Reloga os chars depois do server save.
+- Auto-reconnect: reloga quem cair ou morrer. Vem desligado; ligue em **Configurações**.
+- Quando precisa de você (login recusado, jogo desatualizado, servidor fora), avisa com som e diz o que fazer.
 
 ## O que ele não faz
 - Não pede nem guarda seu e-mail e sua senha. O login usa o que o próprio client já lembra. Para saber qual conta é qual, ele mostra o e-mail no client por um instante e esconde de novo.
