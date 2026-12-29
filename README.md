@@ -4,7 +4,7 @@ Programa para Windows que abre seus clients do AmonOT, loga seus chars, avisa qu
 
 ## Baixar
 
-**[Baixar o instalador (versão 1.2.1)](https://github.com/eemb/amon-manager/raw/main/AmonManager-Instalar.exe)**
+**[Baixar o instalador (versão 1.3.0)](https://github.com/eemb/amon-manager/raw/main/AmonManager-Instalar.exe)**
 
 Versão de teste: se algo der errado, conte o que aconteceu e mande o arquivo criado em **Configurações > Enviar diagnóstico**.
 
@@ -25,7 +25,16 @@ Depois disso, é só abrir e clicar em **Logar todos**.
 - Acha o script na lista do client, dá Load e liga. Para trocar, clique no nome do script no painel.
 - Reloga os chars depois do server save.
 - Auto-reconnect: reloga quem cair ou morrer. Vem desligado; ligue em **Configurações**.
+- Mostra o level de cada char e avisa quando ele chega no 2.000, com som, destaque na tela e, se você quiser, mensagem no Telegram. O level do aviso é você quem escolhe.
+- Fecha ou reinicia todos os clients de uma vez, esperando os chars saírem do combate.
 - Quando precisa de você (login recusado, jogo desatualizado, servidor fora), avisa com som e diz o que fazer.
+
+## Aviso de level no Telegram
+1. No Telegram, abra o **@BotFather**, mande `/newbot` e copie o token que ele enviar.
+2. Abra o seu bot, aperte **Iniciar** e mande um "oi".
+3. No Amon Manager, vá em **Gerenciar > Aviso de level**, cole o token e clique em **Conectar**.
+
+Quando o aviso chegar, responda qualquer coisa ao bot para ele parar de repetir. O token fica guardado só no seu PC. Não passe para ninguém.
 
 ## O que ele não faz
 - Não pede nem guarda seu e-mail e sua senha. O login usa o que o próprio client já lembra. Para saber qual conta é qual, ele mostra o e-mail no client por um instante e esconde de novo.
